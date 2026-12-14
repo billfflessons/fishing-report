@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mockup: lighter review box backgrounds</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#1b1f22;font-family:"DM Sans",Arial,sans-serif;color:#e8ecef}
+.note{max-width:1344px;margin:0 auto;padding:14px 20px;font-size:15px;line-height:1.5;color:#e8ecef}
+.note b{color:#68c5cf}
+.stage{position:relative;width:1344px;height:667px;margin:0 auto;background:url(home.jpg) no-repeat 0 0/1344px 667px}
+.card{position:absolute;left:56px;top:356px;width:454px;height:196px;box-sizing:border-box;padding:20px 22px;background:rgba(17,20,29,.92);border:.8px solid rgb(39,49,73);border-radius:6px;overflow:hidden}
+.lab{font:700 12px/18px "DM Sans",Arial,sans-serif;letter-spacing:1.44px;text-transform:uppercase;color:rgb(104,197,207);margin:0 0 18px}
+.pause{position:absolute;right:20px;top:18px;width:22px;height:22px;border:0;background:none;cursor:pointer;padding:0}
+.pause span{display:inline-block;width:4px;height:14px;border:1.5px solid #fff;border-radius:2px;margin:0 2px;box-sizing:border-box}
+.q{font:400 19px/27.55px "Playfair Display",Georgia,serif;color:#fff;margin:0 0 10px}
+.who{font:400 14px/21px "DM Sans",Arial,sans-serif;color:rgb(211,205,197)}
+.who b{color:#fff}
+.who a{color:rgb(104,197,207);text-decoration:underline;text-underline-offset:3px}
+.who a:hover{color:#fff}
+.fade{transition:opacity .45s}.hide{opacity:0}
+.count{max-width:1344px;margin:8px auto 0;padding:0 20px;font-size:13px;color:#a3acb4}
+
+.card{transition:background .3s,border-color .3s;cursor:pointer}
+.card.s1{background:rgba(17,20,29,.55);border-color:rgba(255,255,255,.12);backdrop-filter:blur(6px)}
+.card.s2{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);backdrop-filter:blur(10px)}
+.card.s3{background:rgba(52,78,92,.6);border-color:rgba(104,197,207,.35);backdrop-filter:blur(6px)}
+.card.s4{background:rgba(246,241,233,.92);border-color:rgba(246,241,233,.92)}
+.card.s4 .lab{color:rgb(31,122,133)}.card.s4 .q{color:#1b1f22}.card.s4 .who{color:#55534f}.card.s4 .who b{color:#1b1f22}.card.s4 .who a{color:rgb(31,122,133)}
+.card.s5{background:none;border-color:transparent}
+.card.s5 .q,.card.s5 .who,.card.s5 .lab{text-shadow:0 1px 6px rgba(0,0,0,.85)}
+.pick{max-width:1344px;margin:0 auto;padding:0 20px 12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:15px}
+.pick button{font:700 14px "DM Sans",Arial;padding:8px 14px;border-radius:6px;border:1px solid #68c5cf;background:#262c31;color:#e8ecef;cursor:pointer}
+.pick button.on{background:#68c5cf;color:#11141d}
+.now{margin-left:8px;color:#a3acb4}
+</style></head><body>
+<div class="note"><b>Mockup, not live.</b> Your homepage with the review box in lighter backgrounds. The pause button is gone. Click a button below to switch shades. Clicking the quote still goes to the next review, and the source name still links to your Reviews page.</div>
+<div class="pick"><span>Background:</span><button data-s="s1">1 · Lighter see-through dark</button><button data-s="s2">2 · Frosted glass</button><button data-s="s3">3 · Slate blue</button><button data-s="s4">4 · Light cream</button><button data-s="s5">5 · No box</button><button data-s="s0">Today (black)</button></div>
+<div class="stage">
+ <div class="card s1" id="card">
+  <div class="fade" id="f"><div class="lab" id="l"></div><p class="q" id="q"></p><div class="who"><b id="n"></b> · <a id="s" href="https://flycastinginstruction.com/reviews" title="Read all reviews"></a></div></div>
+ </div>
+</div>
+<div class="count" id="c"></div>
+<script>
+var D=[{"q": "Bill is a master, and more importantly, a truly incredible teacher.", "n": "Phil B.", "s": "Yelp", "l": "Real result"}, {"q": "I had zero experience with fly fishing and after just one session I was casting confidently.", "n": "Michael T.", "s": "Student review", "l": "Real student"}, {"q": "Bill completely breaks down the mechanics and explains the simple geometry behind fly casting.", "n": "Thomas B.", "s": "Yelp", "l": "Real result"}, {"q": "We walked in knowing zero about fly fishing and left feeling confident enough to practice on our own.", "n": "Ross P.", "s": "Yelp", "l": "Real student"}, {"q": "I was a 'terminal intermediate' fly caster. I wasn't getting any better... Bill has changed my fly fishing life.", "n": "Mary N.", "s": "Yelp", "l": "Real result"}, {"q": "Bill is an excellent teacher, patient and thorough... The time 'flew' by.", "n": "Rey H.", "s": "Yelp", "l": "Real student"}, {"q": "I had a trip to Alaska scheduled. Only one minor problem - I had never fished. He got me ready to go and I enjoyed it.", "n": "Joe Straton", "s": "Google", "l": "Real result"}, {"q": "He is by far the most effective fly casting instructor I have had.", "n": "Joshua L.", "s": "Yelp", "l": "Real student"}, {"q": "I bought a lesson for my husband as a birthday gift and he absolutely loved it.", "n": "Sarah K.", "s": "Student review", "l": "Real result"}, {"q": "His style of asking questions ensures that you get it, and don't just nod and listen.", "n": "M V.", "s": "Yelp", "l": "Real student"}, {"q": "I have been a certified ski instructor and taught tennis... so I understand what makes a good teacher, Bill IS NOT GOOD, he is Great.", "n": "Jackie C.", "s": "Yelp", "l": "Real result"}, {"q": "Anyone new to fly fishing needs the intro lesson. This was an invaluable lesson.", "n": "Dale T.", "s": "Yelp", "l": "Real student"}, {"q": "Bill has prepared me for trips to Argentina, Mongolia, and Cuba...", "n": "Mary N.", "s": "Yelp", "l": "Real result"}, {"q": "I'd always assumed fly fishing was too technical for me to pick up as an adult. Bill proved me completely wrong.", "n": "Lisa H.", "s": "Student review", "l": "Real student"}, {"q": "Bill is a true savant of fly casting and has a great sense of humor to boot!", "n": "Max Brimelow", "s": "Google", "l": "Real result"}, {"q": "Bill made everything click by explaining the physics behind casting in a way that just made sense.", "n": "Ross P.", "s": "Yelp", "l": "Real student"}, {"q": "He is patient, explains the movements in easily grasped terms, demonstrates clearly...", "n": "Diane Brown", "s": "TeachStreet", "l": "Real result"}, {"q": "My son and I took a father-son lesson and it was one of the best things we've done together.", "n": "Greg M.", "s": "Student review", "l": "Real student"}, {"q": "Bill has the ability to analyze exactly the minute changes that one needs to make to correct any type of problem.", "n": "Mary N.", "s": "Yelp", "l": "Real result"}, {"q": "Finally somebody explained it simply with patience and I had great results.", "n": "Alex S.", "s": "Yelp", "l": "Real student"}, {"q": "I have actually had (on two occasions) guides row over to me and tell me what a great cast I had.", "n": "Mary N.", "s": "Yelp", "l": "Real result"}, {"q": "Neither of us had any prior fly fishing experience... by the end of our lesson we were casting comfortably.", "n": "Mr. and Mrs. Wilhelmi", "s": "TeachStreet", "l": "Real student"}, {"q": "Right off the bat, you can tell that Bill is a master at his craft.", "n": "Gagandeep S.", "s": "Yelp", "l": "Real result"}, {"q": "...Bill is the first who could truly explain (and demonstrate) what I was doing wrong and how to correct it.", "n": "B. Lattin", "s": "TeachStreet", "l": "Real student"}, {"q": "It's helped tremendously and I can say that my casting has become more efficient and accurate.", "n": "Ivan D.", "s": "Yelp", "l": "Real result"}, {"q": "Bill makes learning fun and un-intimidating.", "n": "Maggie K.", "s": "Yelp", "l": "Real student"}, {"q": "I would HIGHLY recommend Bill to anyone who wants to get involved in fly fishing.", "n": "E L.", "s": "Yelp", "l": "Real result"}, {"q": "Took a group lesson with three friends and it was one of the best afternoons we've had in a long time.", "n": "Jennifer L.", "s": "Student review", "l": "Real student"}, {"q": "He explains everything and has the patience of a saint.", "n": "David B.", "s": "Yelp", "l": "Real result"}, {"q": "I realized just how wrong I've been doing it all these years.", "n": "Max Brimelow", "s": "Google", "l": "Real student"}, {"q": "Bill was great, had my son casting 40 feet and corrected my poorly shaped loops.", "n": "Jim A.", "s": "Yelp", "l": "Real result"}, {"q": "Can't recommend Bill enough, he's an amazing teacher and what he can do with the fly rod is out of this world.", "n": "Alex S.", "s": "Yelp", "l": "Real student"}, {"q": "Bill really understands the learning process; he breaks everything down into small understandable bites...", "n": "Paul Sharp", "s": "TeachStreet", "l": "Real result"}, {"q": "I feel confident I can practice at home and know what I'm doing right or wrong.", "n": "Andy Peterson", "s": "Google", "l": "Real student"}, {"q": "Not only is he a very patient instructor, but he is also extremely well versed in the physics of fly casting...", "n": "Joshua L.", "s": "Yelp", "l": "Real result"}, {"q": "I asked some of the old timers who they would recommend for lessons. They all said get Bill, he really knows his casting and is a great teacher.", "n": "Dale S.", "s": "TeachStreet", "l": "Real student"}, {"q": "Bill is worth flying to if you have to, simply put he is the best of the best.", "n": "Phil B.", "s": "Yelp", "l": "Real result"}, {"q": "I knew nothing about fly casting before my first lesson with Bill.", "n": "Chris", "s": "TeachStreet", "l": "Real student"}, {"q": "Bill Ward exudes professionalism, wisdom, knowledge, and kindness. I look forward to my next lesson.", "n": "Harold G.", "s": "Yelp", "l": "Real result"}, {"q": "We had a great time, laughed and learned a lot.", "n": "Jan Ting", "s": "TeachStreet", "l": "Real student"}, {"q": "Bill knows fly casting from A to Z, both single and double handed, and is an excellent teacher of his craft.", "n": "George Tunnell", "s": "TeachStreet", "l": "Real result"}, {"q": "Do yourself a favor: if you're interested in fly fishing, see Bill.", "n": "Alex S.", "s": "Yelp", "l": "Real student"}],i=0,paused=false,t;
+
+function show(k){var d=D[k];document.getElementById('l').textContent=d.l;document.getElementById('q').textContent='“'+d.q.replace(/'/g,'’')+'”';document.getElementById('n').textContent=d.n;document.getElementById('s').textContent=d.s;document.getElementById('c').textContent='Review '+(k+1)+' of '+D.length;}
+function next(){var f=document.getElementById('f');f.classList.add('hide');setTimeout(function(){i=(i+1)%D.length;show(i);f.classList.remove('hide');},450);}
+show(0);t=setInterval(function(){if(!paused)next();},7000);
+
+document.querySelector('.card').addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+
+var B=document.querySelectorAll('.pick button');B.forEach(function(b){b.onclick=function(){B.forEach(function(x){x.classList.remove('on')});b.classList.add('on');document.getElementById('card').className='card '+b.dataset.s;};});B[0].classList.add('on');
+</script>
+</body></html>
