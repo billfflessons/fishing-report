@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mockup: rotating student reviews on the homepage</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#1b1f22;font-family:"DM Sans",Arial,sans-serif;color:#e8ecef}
+.note{max-width:1344px;margin:0 auto;padding:14px 20px;font-size:15px;line-height:1.5;color:#e8ecef}
+.note b{color:#68c5cf}
+.stage{position:relative;width:1344px;height:667px;margin:0 auto;background:url(home.jpg) no-repeat 0 0/1344px 667px}
+.card{position:absolute;left:56px;top:356px;width:454px;height:201px;box-sizing:border-box;padding:20px 22px;background:rgba(17,20,29,.92);border:.8px solid rgb(39,49,73);border-radius:6px;overflow:hidden}
+.lab{font:700 12px/18px "DM Sans",Arial,sans-serif;letter-spacing:1.44px;text-transform:uppercase;color:rgb(104,197,207);margin:0 0 18px}
+.pause{position:absolute;right:20px;top:18px;width:22px;height:22px;border:0;background:none;cursor:pointer;padding:0}
+.pause span{display:inline-block;width:4px;height:14px;border:1.5px solid #fff;border-radius:2px;margin:0 2px;box-sizing:border-box}
+.q{font:400 19px/27.55px "Playfair Display",Georgia,serif;color:#fff;margin:0 0 10px}
+.who{font:400 14px/21px "DM Sans",Arial,sans-serif;color:rgb(211,205,197)}
+.who b{color:#fff}
+.fade{transition:opacity .45s}.hide{opacity:0}
+.count{max-width:1344px;margin:8px auto 0;padding:0 20px;font-size:13px;color:#a3acb4}
+</style></head><body>
+<div class="note"><b>Mockup, not live.</b> Your homepage as it looks today, with the rotating review box going through <span id="tot"></span> excerpts from Yelp (including the reviews Yelp hides), Google, TeachStreet and your Reviews page. A new review every 7 seconds; the button in the corner pauses it. Ramon's "fool" line, hour counts and the gift button are out.</div>
+<div class="stage">
+ <div class="card"><button class="pause" id="pb" title="Pause reviews" aria-label="Pause reviews"><span></span><span></span></button>
+  <div class="fade" id="f"><div class="lab" id="l"></div><p class="q" id="q"></p><div class="who"><b id="n"></b> <span id="s"></span></div></div>
+ </div>
+</div>
+<div class="count" id="c"></div>
+<script>
+var D=__DATA__,i=0,paused=false,t;
+document.getElementById('tot').textContent=D.length;
+function show(k){var d=D[k];document.getElementById('l').textContent=d.l;document.getElementById('q').textContent='“'+d.q.replace(/'/g,'’')+'”';document.getElementById('n').textContent=d.n;document.getElementById('s').textContent='· '+d.s;document.getElementById('c').textContent='Review '+(k+1)+' of '+D.length;}
+function next(){var f=document.getElementById('f');f.classList.add('hide');setTimeout(function(){i=(i+1)%D.length;show(i);f.classList.remove('hide');},450);}
+show(0);t=setInterval(function(){if(!paused)next();},7000);
+document.getElementById('pb').onclick=function(){paused=!paused;this.title=paused?'Play reviews':'Pause reviews';};
+document.querySelector('.card').addEventListener('click',function(e){if(e.target.closest('.pause'))return;next();});
+</script>
+</body></html>
