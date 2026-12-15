@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel preview - as it looks on a phone</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#2b2f36;font-family:Segoe UI,Arial,sans-serif;color:#eee;display:flex;gap:36px;justify-content:center;align-items:center;min-height:100vh;padding:16px}
+.phone{position:relative;height:min(92vh,900px);aspect-ratio:9/16;background:#000;border-radius:38px;border:10px solid #111;box-shadow:0 0 0 2px #555,0 20px 60px rgba(0,0,0,.6);overflow:hidden}
+.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.ui{position:absolute;inset:0;pointer-events:none;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.top{position:absolute;top:3.5%;left:5%;right:5%;display:flex;justify-content:space-between;font-weight:700;font-size:clamp(14px,2.4vh,22px)}
+.side{position:absolute;right:3.5%;bottom:17%;display:flex;flex-direction:column;align-items:center;gap:2.6vh;font-size:clamp(10px,1.4vh,13px)}
+.side div{display:flex;flex-direction:column;align-items:center;gap:3px}
+.side svg{width:clamp(22px,3.4vh,32px);height:clamp(22px,3.4vh,32px);fill:none;stroke:#fff;stroke-width:2}
+.cap{position:absolute;left:4%;right:20%;bottom:4.5%;font-size:clamp(11px,1.6vh,15px);line-height:1.35}
+.who{display:flex;align-items:center;gap:8px;font-weight:700;margin-bottom:6px}
+.av{width:clamp(24px,3.4vh,32px);height:clamp(24px,3.4vh,32px);border-radius:50%;background:#0b2a4a;border:2px solid #fff}
+.fol{border:1px solid #fff;border-radius:6px;padding:1px 8px;font-weight:600}
+.ai{font-size:.85em;opacity:.9;margin-top:5px}
+.panel{max-width:300px;font-size:16px;line-height:1.5}
+.panel h1{font-size:20px;margin:0 0 10px}
+button{font-size:18px;padding:12px 20px;border-radius:10px;border:0;background:#68c5cf;color:#06222b;font-weight:700;cursor:pointer;width:100%;margin:6px 0}
+label{display:flex;gap:8px;align-items:center;margin-top:10px;cursor:pointer}
+input{width:20px;height:20px}
+.big{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.big span{background:rgba(0,0,0,.55);border-radius:50%;width:90px;height:90px;display:flex;align-items:center;justify-content:center;font-size:44px;padding-left:8px}
+</style></head><body>
+<div class="phone" id="phone">
+ <video id="v" src="https://cdn.jsdelivr.net/gh/billfflessons/fishing-report@7105edb8f00998f98e253782457e7af68b765df4/mockups/reel-v4/reel.mp4" playsinline preload="auto"></video>
+ <div class="big" id="big"><span>&#9654;</span></div>
+ <div class="ui" id="ui">
+  <div class="top"><span>Reels</span><span>&#9679;&#9679;&#9679;</span></div>
+  <div class="side">
+   <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.5 12 21 12 21z"/></svg>Like</div>
+   <div><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg>Comment</div>
+   <div><svg viewBox="0 0 24 24"><path d="M22 3 9 14M22 3l-7 19-3-8-8-3z"/></svg>Share</div>
+   <div><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>Save</div>
+  </div>
+  <div class="cap">
+   <div class="who"><span class="av"></span>billwardflyfishing <span class="fol">Follow</span></div>
+   <div>Private fly fishing lessons in Foster City. Call or text Bill... <b>more</b></div>
+   <div class="ai">&#9834; Original audio &nbsp;·&nbsp; AI info</div>
+  </div>
+ </div>
+</div>
+<div class="panel">
+ <h1>The ad as it will look on a phone</h1>
+ <p>Click the phone or the button to play with sound.</p>
+ <button id="play">Play / Pause</button>
+ <button id="again">Start over</button>
+ <label><input type="checkbox" id="show" checked> Show Instagram's buttons and caption</label>
+ <p style="font-size:14px;opacity:.8;margin-top:16px">The buttons and caption are drawn where Instagram puts them, so you can see what they cover.</p>
+</div>
+<script>
+const v=document.getElementById('v'),big=document.getElementById('big');
+function tog(){ if(v.paused){v.play()}else{v.pause()} }
+v.addEventListener('play',()=>big.style.display='none');
+v.addEventListener('pause',()=>big.style.display='flex');
+document.getElementById('phone').onclick=tog;
+document.getElementById('play').onclick=tog;
+document.getElementById('again').onclick=()=>{v.currentTime=0;v.play()};
+document.getElementById('show').onchange=e=>document.getElementById('ui').style.display=e.target.checked?'block':'none';
+</script>
+</body></html>
