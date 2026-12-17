@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup: adding "fly fishing school" - Bill Ward's School of Fly Fishing</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#eef0f2;font-family:"DM Sans",Arial,sans-serif;color:#1d2a33}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 24px 60px}
+  h1.page{font-family:"Playfair Display",Georgia,serif;font-size:30px;margin:0 0 6px}
+  .intro{font-size:17px;color:#46545e;margin:0 0 28px;line-height:1.5}
+  .sec{background:#fff;border-radius:12px;padding:26px 28px;margin-bottom:26px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .sec h2{font-family:"Playfair Display",Georgia,serif;font-size:23px;margin:0 0 4px}
+  .sec .why{font-size:15px;color:#5b666c;margin:0 0 18px;line-height:1.5}
+  .row{display:flex;gap:22px;flex-wrap:wrap}
+  .col{flex:1;min-width:300px}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1px;padding:3px 9px;border-radius:4px;margin-bottom:10px}
+  .now{background:#e7e9eb;color:#4b555c}
+  .new{background:#dff3ea;color:#0b6b47}
+  .g{border:1px solid #dfe1e5;border-radius:8px;padding:16px 18px;font-family:Arial,sans-serif;background:#fff}
+  .g .site{font-size:14px;color:#202124}
+  .g .url{font-size:12px;color:#4d5156;margin-bottom:4px}
+  .g .t{font-size:20px;color:#1a0dab;line-height:1.3;margin-bottom:4px}
+  .g .d{font-size:14px;color:#4d5156;line-height:1.58}
+  mark{background:#fff1a8;padding:0 2px;border-radius:2px}
+  /* homepage hero replica */
+  .hero{position:relative;background:#0d0f10;border-radius:8px;overflow:hidden;min-height:520px;display:flex}
+  .hero .txt{position:relative;z-index:2;padding:34px 40px;max-width:560px;color:#fff}
+  .hero .img{position:absolute;right:0;top:0;bottom:0;width:60%;background:url("https://flycastinginstruction.com/airo-assets/images/pages/home/hero-lesson") center/cover no-repeat}
+  .hero .img:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d0f10 0%,rgba(13,15,16,.6) 35%,rgba(13,15,16,0) 70%)}
+  .hero h3{font-family:"Playfair Display",Georgia,serif;font-size:36px;line-height:1.15;margin:0 0 14px}
+  .hero .tl{font-family:"Playfair Display",Georgia,serif;font-size:27px;line-height:1.3;margin:0 0 20px}
+  .hero .tl span{display:block}.hero .tl .b{color:#6cc3c9}
+  .hero .lab{font-size:12px;letter-spacing:1.5px;color:#6cc3c9;font-weight:700;margin-bottom:6px}
+  .hero .q{font-family:"Playfair Display",Georgia,serif;color:#8fd0d4;font-size:19px;line-height:1.45;margin:0 0 6px}
+  .hero .who{font-size:14px;margin-bottom:26px}
+  .hero .lvl{font-size:17px;line-height:1.55;color:#dcdcdc;margin:0 0 16px}
+  .hero .lvl.changed{outline:2px dashed #f2c94c;outline-offset:6px;border-radius:2px}
+  .hero .gtee{border:1px solid #2c3338;background:#14181b;border-radius:6px;padding:14px 18px;font-size:16px;line-height:1.5}
+  .phone{width:375px;border:10px solid #222;border-radius:30px;overflow:hidden;background:#0d0f10;margin:0 auto}
+  .phone .hero{min-height:0;display:block;border-radius:0}
+  .phone .hero .img{display:none}
+  .phone .hero .txt{padding:26px 20px}
+  .phone .hero h3{font-size:28px}.phone .hero .tl{font-size:22px}
+  /* lessons page replica */
+  .lp{background:#0f2433;color:#fff;border-radius:8px;padding:38px 36px;text-align:center}
+  .lp .eye{font-size:13px;letter-spacing:2px;color:#6cc3c9;font-weight:700;margin-bottom:10px;text-transform:uppercase}
+  .lp h3{font-family:"Playfair Display",Georgia,serif;font-size:40px;margin:0 0 12px}
+  .lp p{font-size:17px;line-height:1.55;color:#d7dee2;max-width:640px;margin:0 auto}
+  /* faq */
+  .faq{border:1px solid #e1e4e6;border-radius:8px;padding:18px 22px}
+  .faq .qq{font-family:"Playfair Display",Georgia,serif;font-size:21px;margin:0 0 10px}
+  .faq .aa{font-size:16px;line-height:1.6;color:#33424c;margin:0}
+  .faq ul{margin:8px 0 8px 0;padding-left:22px}.faq li{margin:4px 0}
+  .note{font-size:14px;color:#5b666c;margin-top:12px;line-height:1.5}
+  .why{background:#152b3a;color:#fff;border-radius:8px;padding:40px 30px;text-align:center}
+  .why h3{font-family:"Playfair Display",Georgia,serif;font-size:42px;margin:0 0 10px}
+  .why .em{font-family:"Playfair Display",Georgia,serif;color:#6cc3c9;font-size:26px;margin:0 0 10px}
+  .why .sub{font-size:17px;color:#e3e8eb}
+  .foot{background:#0d0f10;color:#fff;border-radius:8px;padding:28px 30px}
+  .foot .n{font-family:"Playfair Display",Georgia,serif;font-size:22px}
+  .foot .t{font-size:15px;color:#b9c4ca;margin-top:4px}
+</style></head><body><div class="wrap">
+<h1 class="page">Mockup: adding "fly fishing school"</h1>
+<p class="intro">Nothing here is live. Yellow marks the new words. People search Google for "fishing school", "fly fishing school near me" and "fly fishing schools", and the site only says "school" inside the business name. Page titles and big headings stay exactly as they are now.</p>
+
+<div class="sec"><h2>1. Homepage, as it shows in Google</h2>
+<p class="why">Only the short description under the blue headline changes. The headline stays "Fly Fishing Classes &amp; Lessons in the Bay Area | Bill Ward".</p>
+<div class="row">
+<div class="col"><span class="tag now">NOW</span><div class="g"><div class="site">Bill Ward's School of Fly Fishing</div><div class="url">https://flycastinginstruction.com</div>
+<div class="t">Fly Fishing Classes &amp; Lessons in the Bay Area | Bill Ward</div>
+<div class="d">Private fly fishing classes and fly casting lessons for individuals, families and private groups in Foster City, CA with International Game Fish Association world record holder ...</div></div></div>
+<div class="col"><span class="tag new">PROPOSED</span><div class="g"><div class="site">Bill Ward's School of Fly Fishing</div><div class="url">https://flycastinginstruction.com</div>
+<div class="t">Fly Fishing Classes &amp; Lessons in the Bay Area | Bill Ward</div>
+<div class="d"><mark>Fly fishing school</mark> in Foster City, CA: private fly fishing classes and fly casting lessons for individuals, families and private groups with International Game Fish ...</div></div></div>
+</div></div>
+
+<div class="sec"><h2>2. Homepage, "Why Learn with Bill?" section</h2>
+<p class="why">One line under the heading changes. Same size, same place.</p>
+<div class="row">
+<div class="col"><span class="tag now">NOW</span><div class="why"><h3>Why Learn with Bill?</h3><div class="em">Experience matters.</div><div class="sub">Teaching fly fishing in the Bay Area since 1979</div></div></div>
+<div class="col"><span class="tag new">PROPOSED</span><div class="why"><h3>Why Learn with Bill?</h3><div class="em">Experience matters.</div><div class="sub">A Bay Area <mark style="color:#152b3a">fly fishing school</mark>, teaching since 1979</div></div></div>
+</div></div>
+
+<div class="sec"><h2>3. Footer, on every page</h2>
+<p class="why">The small line under the school name at the bottom of every page. Because it is on every page, it puts the word on the whole site.</p>
+<div class="row">
+<div class="col"><span class="tag now">NOW</span><div class="foot"><div class="n">Bill Ward's School of Fly Fishing</div><div class="t">Fly Fishing Lessons in the Bay Area</div></div></div>
+<div class="col"><span class="tag new">PROPOSED</span><div class="foot"><div class="n">Bill Ward's School of Fly Fishing</div><div class="t">Fly Fishing <mark style="color:#111">School &amp;</mark> Lessons in the Bay Area</div></div></div>
+</div></div>
+
+<div class="sec"><h2>4. New FAQ question</h2>
+<p class="why">Added to the FAQ page, in the Getting Started group. Every fact in the answer is already on the site.</p>
+<div class="faq"><div class="qq">What makes your <mark>fly fishing school</mark> different?</div>
+<p class="aa">Every class is private and taught personally by Bill Ward, who has taught fly fishing in the Bay Area since 1979. It is your private group only, never strangers, and never an assistant instructor. All equipment is provided, and classes run 7 days a week, year-round, at Marlin Park in Foster City.</p></div>
+<p class="note">Not changed: page titles, big headings, buttons, and the Acuity booking pages.</p>
+</div>
+</div></body></html>
