@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup: adding "classes" - Bill Ward's School of Fly Fishing</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#eef0f2;font-family:"DM Sans",Arial,sans-serif;color:#1d2a33}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 24px 60px}
+  h1.page{font-family:"Playfair Display",Georgia,serif;font-size:30px;margin:0 0 6px}
+  .intro{font-size:17px;color:#46545e;margin:0 0 28px;line-height:1.5}
+  .sec{background:#fff;border-radius:12px;padding:26px 28px;margin-bottom:26px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .sec h2{font-family:"Playfair Display",Georgia,serif;font-size:23px;margin:0 0 4px}
+  .sec .why{font-size:15px;color:#5b666c;margin:0 0 18px;line-height:1.5}
+  .row{display:flex;gap:22px;flex-wrap:wrap}
+  .col{flex:1;min-width:300px}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1px;padding:3px 9px;border-radius:4px;margin-bottom:10px}
+  .now{background:#e7e9eb;color:#4b555c}
+  .new{background:#dff3ea;color:#0b6b47}
+  .g{border:1px solid #dfe1e5;border-radius:8px;padding:16px 18px;font-family:Arial,sans-serif;background:#fff}
+  .g .site{font-size:14px;color:#202124}
+  .g .url{font-size:12px;color:#4d5156;margin-bottom:4px}
+  .g .t{font-size:20px;color:#1a0dab;line-height:1.3;margin-bottom:4px}
+  .g .d{font-size:14px;color:#4d5156;line-height:1.58}
+  mark{background:#fff1a8;padding:0 2px;border-radius:2px}
+  /* homepage hero replica */
+  .hero{position:relative;background:#0d0f10;border-radius:8px;overflow:hidden;min-height:520px;display:flex}
+  .hero .txt{position:relative;z-index:2;padding:34px 40px;max-width:560px;color:#fff}
+  .hero .img{position:absolute;right:0;top:0;bottom:0;width:60%;background:url("https://flycastinginstruction.com/airo-assets/images/pages/home/hero-lesson") center/cover no-repeat}
+  .hero .img:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d0f10 0%,rgba(13,15,16,.6) 35%,rgba(13,15,16,0) 70%)}
+  .hero h3{font-family:"Playfair Display",Georgia,serif;font-size:36px;line-height:1.15;margin:0 0 14px}
+  .hero .tl{font-family:"Playfair Display",Georgia,serif;font-size:27px;line-height:1.3;margin:0 0 20px}
+  .hero .tl span{display:block}.hero .tl .b{color:#6cc3c9}
+  .hero .lab{font-size:12px;letter-spacing:1.5px;color:#6cc3c9;font-weight:700;margin-bottom:6px}
+  .hero .q{font-family:"Playfair Display",Georgia,serif;color:#8fd0d4;font-size:19px;line-height:1.45;margin:0 0 6px}
+  .hero .who{font-size:14px;margin-bottom:26px}
+  .hero .lvl{font-size:17px;line-height:1.55;color:#dcdcdc;margin:0 0 16px}
+  .hero .lvl.changed{outline:2px dashed #f2c94c;outline-offset:6px;border-radius:2px}
+  .hero .gtee{border:1px solid #2c3338;background:#14181b;border-radius:6px;padding:14px 18px;font-size:16px;line-height:1.5}
+  .phone{width:375px;border:10px solid #222;border-radius:30px;overflow:hidden;background:#0d0f10;margin:0 auto}
+  .phone .hero{min-height:0;display:block;border-radius:0}
+  .phone .hero .img{display:none}
+  .phone .hero .txt{padding:26px 20px}
+  .phone .hero h3{font-size:28px}.phone .hero .tl{font-size:22px}
+  /* lessons page replica */
+  .lp{background:#0f2433;color:#fff;border-radius:8px;padding:38px 36px;text-align:center}
+  .lp .eye{font-size:13px;letter-spacing:2px;color:#6cc3c9;font-weight:700;margin-bottom:10px;text-transform:uppercase}
+  .lp h3{font-family:"Playfair Display",Georgia,serif;font-size:40px;margin:0 0 12px}
+  .lp p{font-size:17px;line-height:1.55;color:#d7dee2;max-width:640px;margin:0 auto}
+  /* faq */
+  .faq{border:1px solid #e1e4e6;border-radius:8px;padding:18px 22px}
+  .faq .qq{font-family:"Playfair Display",Georgia,serif;font-size:21px;margin:0 0 10px}
+  .faq .aa{font-size:16px;line-height:1.6;color:#33424c;margin:0}
+  .faq ul{margin:8px 0 8px 20px;padding:0}.faq li{margin:4px 0}
+  .note{font-size:14px;color:#5b666c;margin-top:12px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1 class="page">Mockup: adding the word "classes"</h1>
+<p class="intro">Nothing here is live. Yellow marks the new words. The word "lessons" stays everywhere it is now; "classes" is added next to it, because people search Google for "fishing classes near me" and "fly fishing classes", and the site almost never uses that word.</p>
+
+<!-- 1 -->
+<div class="sec">
+<h2>1. Homepage, as it shows in Google</h2>
+<p class="why">This is the blue headline and short description people see in Google results. Google gives the most weight to the headline.</p>
+<div class="row">
+<div class="col"><span class="tag now">NOW</span>
+<div class="g"><div class="site">Bill Ward's School of Fly Fishing</div><div class="url">https://flycastinginstruction.com</div>
+<div class="t">Fly Fishing Lessons in the Bay Area | Bill Ward</div>
+<div class="d">Private fly fishing and fly casting lessons for individuals and private groups in Foster City, CA with International Game Fish Association world record holder Bill Ward. All gear provided ...</div></div></div>
+<div class="col"><span class="tag new">PROPOSED</span>
+<div class="g"><div class="site">Bill Ward's School of Fly Fishing</div><div class="url">https://flycastinginstruction.com</div>
+<div class="t">Fly Fishing <mark>Classes &amp;</mark> Lessons in the Bay Area | Bill Ward</div>
+<div class="d">Private fly fishing <mark>classes</mark> and fly casting lessons for individuals, <mark>families</mark> and private groups in Foster City, CA with International Game Fish Association world record holder Bill Ward. All gear ...</div></div></div>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="sec">
+<h2>2. Homepage top, on a computer</h2>
+<p class="why">One line changes (dashed box). It replaces "Lessons for all levels, from beginners to advanced anglers." Everything else stays as it is now.</p>
+<div class="hero">
+ <div class="img"></div>
+ <div class="txt">
+  <h3>Professional Fly Fishing Lessons in the Bay Area</h3>
+  <div class="tl"><span>Real Students.</span><span class="b">Real Results.</span><span>Real Verified Reviews.</span></div>
+  <div class="lab">REAL RESULT</div>
+  <div class="q">"Bill is a master, and more importantly, a truly incredible teacher."</div>
+  <div class="who"><b>Phil B.</b> · Yelp</div>
+  <p class="lvl changed">Private fly fishing <mark>classes</mark> with Bill Ward at Marlin Park, Foster City, for beginners to advanced. Never fished before? Perfect. All equipment is included.</p>
+  <div class="gtee"><b>First Lesson Guarantee:</b> If you're not satisfied, I am not satisfied. The lesson is on me. — Bill</div>
+ </div>
+</div>
+<div class="row" style="margin-top:14px"><div class="col"><span class="tag now">NOW, that line reads</span><div style="font-size:16px;color:#46545e">Lessons for all levels, from beginners to advanced anglers.</div></div></div>
+</div>
+
+<!-- 3 -->
+<div class="sec">
+<h2>3. Homepage top, on a phone (actual phone width)</h2>
+<p class="why">Same change. On a phone the new line is 5 lines instead of 2, so the page gets slightly longer.</p>
+<div class="phone"><div class="hero"><div class="txt">
+  <h3>Professional Fly Fishing Lessons in the Bay Area</h3>
+  <div class="tl"><span>Real Students.</span><span class="b">Real Results.</span><span>Real Verified Reviews.</span></div>
+  <div class="lab">REAL RESULT</div>
+  <div class="q">"Bill is a master, and more importantly, a truly incredible teacher."</div>
+  <div class="who"><b>Phil B.</b> · Yelp</div>
+  <p class="lvl changed">Private fly fishing <mark>classes</mark> with Bill Ward at Marlin Park, Foster City, for beginners to advanced. Never fished before? Perfect. All equipment is included.</p>
+  <div class="gtee"><b>First Lesson Guarantee:</b> If you're not satisfied, I am not satisfied. The lesson is on me. — Bill</div>
+</div></div></div>
+</div>
+
+<!-- 4 -->
+<div class="sec">
+<h2>4. Lessons page</h2>
+<p class="why">The page heading and its Google headline and description. The page address stays the same.</p>
+<div class="row">
+<div class="col"><span class="tag now">NOW</span>
+<div class="lp"><div class="eye">Foster City, CA · Private Lessons</div><h3>Fly Fishing Lessons</h3><p>Private lessons for individuals and private groups, all skill levels — taught by IGFA World Record holder Bill Ward at Marlin Park in Foster City, CA.</p></div></div>
+<div class="col"><span class="tag new">PROPOSED</span>
+<div class="lp"><div class="eye">Foster City, CA · Private <mark style="color:#1d2a33">Classes</mark> &amp; Lessons</div><h3>Fly Fishing <mark style="color:#1d2a33">Classes</mark> &amp; Lessons</h3><p>Private <mark style="color:#1d2a33">classes</mark> for individuals, <mark style="color:#1d2a33">families</mark> and private groups, all skill levels — taught by IGFA World Record holder Bill Ward at Marlin Park in Foster City, CA.</p></div></div>
+</div>
+<div class="row" style="margin-top:18px">
+<div class="col"><span class="tag now">NOW, in Google</span>
+<div class="g"><div class="url">https://flycastinginstruction.com › fly-casting-lessons</div>
+<div class="t">Fly Casting Lessons in Foster City, CA | Bill Ward</div>
+<div class="d">Private fly casting and fly fishing lessons for individuals and private groups at Marlin Park, Foster City. FFF certified instructor, all skill levels, equipment included.</div></div></div>
+<div class="col"><span class="tag new">PROPOSED, in Google</span>
+<div class="g"><div class="url">https://flycastinginstruction.com › fly-casting-lessons</div>
+<div class="t">Fly Fishing <mark>Classes</mark> &amp; Lessons in Foster City, CA | Bill Ward</div>
+<div class="d">Private fly fishing <mark>classes</mark> and fly casting lessons for individuals, <mark>families</mark> and private groups at Marlin Park, Foster City. FFF certified instructor, all skill levels, equipment included.</div></div></div>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="sec">
+<h2>5. New FAQ question</h2>
+<p class="why">Added to the FAQ page. Google and AI tools often quote FAQ answers word for word. The class types and prices come from the Lessons page as it is now.</p>
+<div class="faq">
+<div class="qq">Do you offer fly fishing <mark>classes</mark>?</div>
+<p class="aa">Yes. Every class is private and taught personally by Bill at Marlin Park in Foster City, with all equipment provided. There are three kinds:</p>
+<ul class="aa">
+<li><b>New students:</b> the First Lesson, Introduction to Fly Fishing, for one person, a senior (65+), a family of two, or two friends.</li>
+<li><b>Continuing students:</b> improve accuracy, distance and loop control, or prepare for a fishing trip.</li>
+<li><b>Two-handed / Spey casting.</b></li>
+</ul>
+<p class="aa">See every class and price on the Lessons page, or book online.</p>
+</div>
+<p class="note">Not changed: the "Book Your Lesson" buttons and the Acuity booking pages, which say "lesson". They stay matching each other.</p>
+</div>
+
+</div>
+</body>
+</html>
