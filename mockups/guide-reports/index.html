@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup: Guide Reports</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#11141d;font-family:"DM Sans",Arial,sans-serif;color:#fff}
+.note{background:#0b2a4a;color:#fff;padding:14px 20px;font-size:16px;text-align:center;border-bottom:2px solid #2e7d8a}
+.note b{color:#68c5cf}
+.part{max-width:1180px;margin:0 auto;padding:40px 24px}
+.label{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#68c5cf;margin:0 0 6px}
+.ptitle{font-family:"Playfair Display",Georgia,serif;font-size:30px;margin:0 0 8px}
+.pdesc{color:rgba(255,255,255,.75);font-size:17px;line-height:1.5;margin:0 0 28px;max-width:760px}
+hr.sep{border:0;border-top:1px solid #273149;margin:10px 0}
+
+/* phone form */
+.formwrap{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap}
+.phone{width:380px;border:12px solid #000;border-radius:40px;background:#f1f3f4;box-shadow:0 0 0 2px #444,0 20px 50px rgba(0,0,0,.6);overflow:hidden;color:#202124;flex:none}
+.fhead{background:#2e7d8a;color:#fff;padding:20px 18px 16px}
+.fhead h3{margin:0 0 4px;font-size:20px}
+.fhead p{margin:0;font-size:14px;opacity:.9}
+.q{background:#fff;margin:10px 10px;border-radius:10px;padding:14px 16px}
+.q .t{font-weight:700;font-size:15px;margin-bottom:10px}
+.q .t small{font-weight:400;color:#5f6368}
+.pre{background:#e8f4f6;border-radius:6px;padding:9px 11px;font-size:15px}
+.pre-note{font-size:12px;color:#2e7d8a;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid #c4c7c5;border-radius:20px;padding:8px 13px;font-size:15px;background:#fff}
+.chip.on{background:#2e7d8a;border-color:#2e7d8a;color:#fff;font-weight:700}
+.up{display:flex;gap:8px}
+.up div{flex:1;border:1.5px dashed #2e7d8a;border-radius:8px;padding:12px 6px;text-align:center;font-size:14px;color:#2e7d8a;font-weight:700}
+.up div.on{background:#e8f4f6}
+.or{text-align:center;font-size:13px;color:#5f6368;margin:8px 0 0}
+.line{border-bottom:1.5px solid #c4c7c5;padding:6px 0;font-size:15px;color:#202124}
+.send{margin:14px 10px 22px;background:#2e7d8a;color:#fff;text-align:center;border-radius:8px;padding:14px;font-weight:700;font-size:17px}
+.side{flex:1;min-width:300px;font-size:17px;line-height:1.55;color:rgba(255,255,255,.85)}
+.side h4{font-family:"Playfair Display",Georgia,serif;font-size:21px;color:#fff;margin:0 0 10px}
+.side li{margin-bottom:10px}
+.side b{color:#fff}
+
+/* site section */
+.site{background:#11141d;border:1px solid #273149;border-radius:12px;padding:44px 40px}
+.eb{font-size:13px;letter-spacing:2.4px;color:#2e7d8a;text-transform:uppercase;text-align:center;margin:0 0 10px}
+.site h2{font-family:"Playfair Display",Georgia,serif;font-size:38px;text-align:center;margin:0 0 10px}
+.site .sub{text-align:center;color:rgba(255,255,255,.78);font-size:17px;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:#1a2337;border:1px solid #273149;border-radius:16px;padding:22px;display:flex;gap:20px}
+.vid{width:170px;flex:none;aspect-ratio:9/16;border-radius:10px;background-size:cover;background-position:center;position:relative}
+.vid::after{content:"";position:absolute;inset:0;border-radius:10px;background:linear-gradient(transparent 60%,rgba(0,0,0,.55))}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid #fff;z-index:2;display:flex;align-items:center;justify-content:center;font-size:22px;padding-left:4px}
+.dur{position:absolute;right:8px;bottom:8px;z-index:2;font-size:12px;background:rgba(0,0,0,.6);padding:2px 6px;border-radius:4px}
+.info{flex:1;display:flex;flex-direction:column}
+.date{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#2e7d8a}
+.info h3{font-family:"Playfair Display",Georgia,serif;font-size:22px;margin:6px 0 12px}
+.badges{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+.badge{display:flex;align-items:center;gap:8px;font-size:14px}
+.badge span:first-child{width:62px;color:rgba(255,255,255,.6);font-size:12px;letter-spacing:1.4px;text-transform:uppercase}
+.pill{border-radius:20px;padding:4px 12px;font-weight:700;font-size:14px}
+.w-normal{background:#24415c;color:#bfe3ff}
+.w-high{background:#5c4a24;color:#ffe3a6}
+.f-great{background:#1f6b3a;color:#d6ffe2}
+.f-now{background:#c2410c;color:#fff}
+.f-good{background:#1d5f6b;color:#d4f6fb}
+.quote{font-size:15px;color:rgba(255,255,255,.82);line-height:1.5;margin:0 0 14px;font-style:italic}
+.guide{margin-top:auto;border-top:1px solid #273149;padding-top:12px;font-size:14px;color:rgba(255,255,255,.75);line-height:1.6}
+.guide b{color:#fff;font-size:15px}
+.guide a{color:#68c5cf;font-weight:700;text-decoration:none}
+.scale{margin:30px auto 0;max-width:820px;text-align:center;font-size:14px;color:rgba(255,255,255,.6)}
+.scale .pill{display:inline-block;margin:4px 3px}
+.f-tough{background:#3a3f4b;color:#d0d4dc}.f-ok{background:#2d4466;color:#cfe0ff}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<div class="note">Mockup only. Nothing is live. The guide's name, river and video are <b>examples</b>; the photos stand in for the guides' videos.</div>
+
+<div class="part">
+<p class="label">Part 1</p>
+<h1 class="ptitle">What Jason sees on his phone</h1>
+<p class="pdesc">A bookmarked link opens this form. His name and contact info are already filled in, because his link is made just for him. He taps four things and sends.</p>
+<div class="formwrap">
+ <div class="phone">
+  <div class="fhead"><h3>River Report</h3><p>for Bill Ward's Fishing Report page</p></div>
+  <div class="q"><div class="t">Guide</div><div class="pre">Jason Lozano, 530 Outfitters<br>(530) 918-3488</div><div class="pre-note">Filled in automatically from your personal link</div></div>
+  <div class="q"><div class="t">River</div><div class="chips"><span class="chip on">Lower Sac</span><span class="chip">Upper Sac</span><span class="chip">Trinity</span><span class="chip">McCloud</span><span class="chip">Fall River</span><span class="chip">Pit</span><span class="chip">Klamath</span><span class="chip">Other</span></div></div>
+  <div class="q"><div class="t">Water</div><div class="chips"><span class="chip">Low &amp; clear</span><span class="chip on">Normal</span><span class="chip">High</span><span class="chip">Off-color</span><span class="chip">Blown out</span></div></div>
+  <div class="q"><div class="t">Fishing</div><div class="chips"><span class="chip">Tough</span><span class="chip">OK</span><span class="chip">Good</span><span class="chip on">Great</span><span class="chip">Get up here now!</span></div></div>
+  <div class="q"><div class="t">Today's video</div><div class="up"><div class="on">&#127909; Add video<br><span style="font-weight:400;font-size:12px">IMG_4471.mov ✓</span></div><div>&#128279; Paste Instagram link</div></div><p class="or">one or the other, either is fine</p></div>
+  <div class="q"><div class="t">One line about today <small>(optional)</small></div><div class="line">Bugs hatching at 2, fish looking up</div></div>
+  <div class="send">Send</div>
+ </div>
+ <div class="side">
+  <h4>Why it takes under two minutes</h4>
+  <ul>
+   <li><b>No typing his name or phone.</b> His personal link fills them in every time.</li>
+   <li><b>Four taps:</b> river, water, fishing, video. The one-line note is optional.</li>
+   <li><b>Video:</b> he picks the clip from his phone, or pastes the link to a Reel he already posted.</li>
+   <li><b>After Send, nobody does anything.</b> Each morning an automatic task picks up new reports, shrinks the video to a phone-friendly size and puts it on your Fishing Report page. Reports drop off after 10 days.</li>
+  </ul>
+ </div>
+</div>
+</div>
+
+<div class="part">
+<hr class="sep">
+<p class="label" style="margin-top:30px">Part 2</p>
+<h1 class="ptitle">The new section on your Fishing Report page</h1>
+<p class="pdesc">It would sit just below Bill's Best Bets, in the same dark style. Every card credits the guide, with his phone number and a link to book a trip.</p>
+
+<div class="site">
+ <p class="eb">Straight from the River</p>
+ <h2>From the Guides</h2>
+ <p class="sub">Fresh reports and video from guides who were on the water this week.</p>
+ <div class="grid">
+  <div class="card">
+   <div class="vid" style="background-image:url(https://cdn.jsdelivr.net/gh/billfflessons/fishing-report@62cd7fb4ffc8980fe0837d5227e445a049a80c0d/mockups/guide-reports/v1.jpg)"><div class="play">&#9654;</div><div class="dur">0:42</div></div>
+   <div class="info">
+    <div class="date">Tuesday, Dec 15</div>
+    <h3>Lower Sacramento</h3>
+    <div class="badges">
+     <div class="badge"><span>Water</span><span class="pill w-normal">Normal</span></div>
+     <div class="badge"><span>Fishing</span><span class="pill f-great">Great</span></div>
+    </div>
+    <p class="quote">"Bugs hatching at 2, fish looking up."</p>
+    <div class="guide"><b>Jason Lozano</b>, 530 Outfitters<br>Call or text <a href="#">(530) 918-3488</a><br><a href="#">Book a trip with 530 Outfitters ›</a></div>
+   </div>
+  </div>
+  <div class="card">
+   <div class="vid" style="background-image:url(https://cdn.jsdelivr.net/gh/billfflessons/fishing-report@62cd7fb4ffc8980fe0837d5227e445a049a80c0d/mockups/guide-reports/v2.jpg)"><div class="play">&#9654;</div><div class="dur">0:31</div></div>
+   <div class="info">
+    <div class="date">Sunday, Dec 13</div>
+    <h3>Trinity River</h3>
+    <div class="badges">
+     <div class="badge"><span>Water</span><span class="pill w-high">High</span></div>
+     <div class="badge"><span>Fishing</span><span class="pill f-now">Get up here now!</span></div>
+    </div>
+    <p class="quote">"Storm pushed fresh steelhead in."</p>
+    <div class="guide"><b>Jason Lozano</b>, 530 Outfitters<br>Call or text <a href="#">(530) 918-3488</a><br><a href="#">Book a trip with 530 Outfitters ›</a></div>
+   </div>
+  </div>
+ </div>
+ <div class="scale">Fishing scale: <span class="pill f-tough">Tough</span><span class="pill f-ok">OK</span><span class="pill f-good">Good</span><span class="pill f-great">Great</span><span class="pill f-now">Get up here now!</span><br>Reports are posted by the guides themselves and shown for 10 days.</div>
+</div>
+</div>
+</body></html>
