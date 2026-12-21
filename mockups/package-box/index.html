@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup: Best Value Package box</title>
+<style>
+body{margin:0;background:#f3efe8;font-family:"Source Sans Pro","Source Sans 3","Segoe UI",Arial,sans-serif;color:#1d1d1d}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 70px}
+h1{font-size:24px;margin:0 0 6px}
+.lead{font-size:16px;color:#555;margin:0 0 26px}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;padding:4px 10px;border-radius:4px;margin:0 0 12px}
+.now{background:#e5e5e5;color:#444}.new{background:#dcefe4;color:#1e5e3a}
+.row{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;margin-bottom:46px}
+.col{flex:1 1 560px;max-width:640px}
+.phone{flex:0 0 375px;width:375px}
+.page{background:#f3efe8;padding:0}
+/* current box, copied as it looks today */
+.old{border:2px solid #8f3a2c;background:#fffdf9;padding:24px 24px 34px}
+.old p{margin:0;font-size:16px;line-height:1.55}
+.old .t{font-weight:700}
+.old .gap{height:28px}
+.old .btn{margin-top:30px;background:#8f3a2c;color:#fff;text-align:center;font-weight:700;letter-spacing:.04em;padding:16px;font-size:17px}
+</style></head><body><div class="wrap">
+<h1>Mockup: the Best Value Package box on your Book page</h1>
+<p class="lead">Same facts, same price, same Buy button. Left: computer. Right: phone.</p>
+
+<span class="tag now">NOW</span>
+<div class="row">
+ <div class="col page"><div class="old">
+  <div class="gap"></div>
+  <p class="t">BEST VALUE PACKAGE: SAVE $110</p>
+  <p class="t">3 lessons, 6.5 hours: $425 <s>$535</s></p>
+  <div class="gap"></div><div class="gap"></div>
+  <p>• Introduction to Fly Fishing, 3.5 hours (two 15-minute breaks): $245 value</p>
+  <p>• Continuing Casting Lesson, 1.5 hours: $145 value</p>
+  <p>• Continuing Casting Lesson, 1.5 hours: $145 value</p>
+  <p>One code covers all three lessons. Book each one at your own pace. All equipment provided.</p>
+  <div class="gap"></div>
+  <p>When you book each lesson, enter your code in the "Package, gift, or coupon code" box on the booking form. You won't be charged.</p>
+  <div class="btn">BUY THE PACKAGE: $425</div>
+ </div></div>
+</div>
+
+<span class="tag new">NEW</span>
+<div class="row">
+ <div class="col page" id="newdesk"></div>
+ <div class="phone page" id="newphone"></div>
+</div>
+
+<template id="box">
+<div style="border:1px solid #d9cfc0;border-top:6px solid #8f3a2c;background:#fffdf9;border-radius:6px;padding:30px 30px 28px;box-shadow:0 2px 10px rgba(60,40,20,.08);">
+ <div style="display:inline-block;background:#8f3a2c;color:#fff;font-size:12px;font-weight:700;letter-spacing:.14em;padding:5px 12px;border-radius:3px;">BEST VALUE · SAVE $110</div>
+ <div style="font-family:Georgia,'Times New Roman',serif;font-size:30px;line-height:1.2;color:#1f2d36;margin:16px 0 6px;">Quick Start Package</div>
+ <div style="font-size:17px;color:#55606a;margin:0 0 18px;">Three private lessons with Bill · 6.5 hours in all</div>
+ <div style="margin:0 0 22px;">
+  <span style="font-family:Georgia,'Times New Roman',serif;font-size:44px;font-weight:700;color:#8f3a2c;line-height:1;">$425</span>
+  <span style="font-size:17px;color:#7a7f84;margin-left:10px;"><s>$535</s> value</span>
+ </div>
+ <table style="width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;margin:0 0 20px;">
+  <tr><td style="padding:12px 0;border-top:1px solid #e8e0d3;vertical-align:top;width:26px;color:#2f7f86;font-weight:700;">✓</td>
+      <td style="padding:12px 8px 12px 0;border-top:1px solid #e8e0d3;"><b>Introduction to Fly Fishing</b><br><span style="color:#5b666c;">3.5 hours, two 15-minute breaks</span></td>
+      <td style="padding:12px 0;border-top:1px solid #e8e0d3;text-align:right;white-space:nowrap;color:#5b666c;vertical-align:top;">$245</td></tr>
+  <tr><td style="padding:12px 0;border-top:1px solid #e8e0d3;vertical-align:top;color:#2f7f86;font-weight:700;">✓</td>
+      <td style="padding:12px 8px 12px 0;border-top:1px solid #e8e0d3;"><b>Continuing Casting Lesson</b><br><span style="color:#5b666c;">1.5 hours</span></td>
+      <td style="padding:12px 0;border-top:1px solid #e8e0d3;text-align:right;white-space:nowrap;color:#5b666c;vertical-align:top;">$145</td></tr>
+  <tr><td style="padding:12px 0;border-top:1px solid #e8e0d3;border-bottom:1px solid #e8e0d3;vertical-align:top;color:#2f7f86;font-weight:700;">✓</td>
+      <td style="padding:12px 8px 12px 0;border-top:1px solid #e8e0d3;border-bottom:1px solid #e8e0d3;"><b>Continuing Casting Lesson</b><br><span style="color:#5b666c;">1.5 hours</span></td>
+      <td style="padding:12px 0;border-top:1px solid #e8e0d3;border-bottom:1px solid #e8e0d3;text-align:right;white-space:nowrap;color:#5b666c;vertical-align:top;">$145</td></tr>
+ </table>
+ <div style="font-size:16px;line-height:1.5;color:#2b2b2b;margin:0 0 18px;">Book each lesson at your own pace. All equipment provided.</div>
+ <div style="background:#f1ebe0;border-left:4px solid #2f7f86;padding:14px 16px;font-size:15.5px;line-height:1.5;color:#2b2b2b;margin:0 0 24px;"><b>How to use your code:</b> when you book each lesson, enter it in the "Package, gift, or coupon code" box on the booking form. You won't be charged.</div>
+ <div style="background:#8f3a2c;color:#fff;text-align:center;font-weight:700;letter-spacing:.06em;font-size:17px;padding:17px 12px;border-radius:4px;">BUY THE PACKAGE: $425</div>
+</div>
+</template>
+<script>
+const t=document.getElementById('box').innerHTML;
+document.getElementById('newdesk').innerHTML=t;
+document.getElementById('newphone').innerHTML=t;
+</script>
+</div></body></html>
